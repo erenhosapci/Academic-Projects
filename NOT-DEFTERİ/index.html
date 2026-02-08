@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Not Defteri</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kişisel Not Defteri</h1>
+
+        <!-- Yeni Not Ekle -->
+        <div class="new-note">
+            <h2>Yeni Not Ekle</h2>
+            <input id="noteTitle" type="text" placeholder="Not Başlığı">
+            <textarea id="noteContent" placeholder="Not İçeriği"></textarea>
+            <button class="add-note" onclick="addNote()">NOTU EKLE</button>
+        </div>
+
+        <!-- Notlarda Ara ve Favoriler -->
+        <div class="search-favorites">
+            <input id="searchInput" type="text" placeholder="Notlarda Ara" oninput="searchNotes()">
+            <span class="label-text">Favoriler</span>
+            <label class="switch">
+                <input id="favoriteFilter" type="checkbox" onclick="filterFavorites()">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+           <!-- Notlar Listesi -->
+           <div id="notesContainer" class="notes"> </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
