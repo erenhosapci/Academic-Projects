@@ -1,0 +1,28 @@
+[
+    {
+      "id": 1,
+      "name": "Mac Mini",
+      "price": 28999,
+      "description": [
+        "10 çekirdekli CPU",
+        "10 çekirdekli GPU",
+        "16 GB birleşik bellek",
+        "256 GB SSD depolama"
+      ],
+      "image": "https://via.placeholder.com/150",
+      "category": "Elektronik"
+    },
+    {
+      "id": 2,
+      "name": "Monitör",
+      "price": 5000,
+      "description": [
+        "27 inç ekran",
+        "4K çözünürlük",
+        "HDR desteği"
+      ],
+      "image": "https://via.placeholder.com/150",
+      "category": "Elektronik"
+    }
+  ]
+  
